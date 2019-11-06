@@ -15,6 +15,7 @@ Used libraries:
 * Retrofit
 * OkHttp3
 * Moshi
+* Glide
 
 Tests:
 * Espresso
@@ -23,13 +24,13 @@ Tests:
 System Crash Report:
 * Crashlytics
 
-
 # Project
 Used Github's project's panel to create tasks for each part of the project. Each task has his own feature branch.
 For each feature branch pull request was made, reviewed (by myself :D ) and merge into main branch.
 
 # Background
-Simple posts reader application, where user can read people posts and look into post detail.
+Simple photos reader application, where user can search for photos by tags, share them, and go to webpage, where original photos is published.
+
 App is done in Clean Architecure principles: 
 [Article about Clean Architecture in Android](https://medium.com/@dmilicic/a-detailed-guide-on-developing-android-apps-using-the-clean-architecture-pattern-d38d71e94029)
 
@@ -41,13 +42,11 @@ After ViewModel retrieves info from UseCase threw observer, then it updates scre
 [MVI Android Article](https://www.raywenderlich.com/817602-mvi-architecture-for-android-tutorial-getting-started)
 
 # What to improve?
-1. UI experience - card items can be done better, post detail could be improved
-2. Transition between screens could use element transition.
-3. Posts validation, by example email.
-4. More UI tests
-5. Application could store data in offline mode and show to the user info that he is currently offline in the case, if there is something stored in data repository. (by example Room from Android Components library).
-6. Code cleaning, image shrinking, proguard or r8 obfuscation
-7. Exclude dimens, strings, themes, styles
+1. UI experience - card items can be done better, photo detail could be improved
+2. More UI tests
+3. Application could store data in offline mode and show to the user info that he is currently offline in the case, if there is something stored in data repository. (by example Room from Android Components library).
+4. Code cleaning, image shrinking, proguard or r8 obfuscation
+5. Exclude dimens, strings, themes, styles
 
 # Testing
 jUnit tests can be started threw Terminal by writing:
