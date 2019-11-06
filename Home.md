@@ -47,6 +47,7 @@ After ViewModel retrieves info from UseCase threw observer, then it updates scre
 3. Application could store data in offline mode and show to the user info that he is currently offline in the case, if there is something stored in data repository. (by example Room from Android Components library).
 4. Code cleaning, image shrinking, proguard or r8 obfuscation
 5. Exclude dimens, strings, themes, styles
+6. Taken and Published Dates should be converted to real dates, and after that sorted properly ascending/descending
 
 # Testing
 jUnit tests can be started threw Terminal by writing:
